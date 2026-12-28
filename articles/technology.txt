@@ -1,0 +1,629 @@
+Invention
+Agricultural science
+Crop
+Weed
+Aquaculture
+Beekeeping
+Dairy
+Gardening
+Intensive farming
+Orchard
+Organic farming
+Sustainable agriculture
+Subsistence agriculture
+Farm
+Barn
+Stable
+Silo
+Granary
+Selective breeding
+Breed
+Livestock
+Hay
+Agronomy
+Horticulture
+Plant breeding
+Cultivar
+Harvest
+Pesticide
+Tillage
+Genetic engineering
+Genetically modified organism
+Cloning
+Gel electrophoresis
+Polymerase chain reaction
+Computing
+Information technology
+Abacus
+Calculator
+Computer security
+Malware
+Digital data
+Data communication
+Open source
+Large language model
+Machine learning
+Computer architecture
+Computer simulation
+Parallel computing
+Pixel
+Computer hardware
+Mobile device
+Smartphone
+IPhone
+Personal computer
+Supercomputer
+Central processing unit
+ENIAC
+Computer program
+Application software
+Database
+Software
+Spreadsheet
+Web browser
+Word processor
+Operating system
+Android (operating system)
+Linux
+Microsoft Windows
+MS-DOS
+Unix
+User interface
+Computer keyboard
+Computer monitor
+Computer mouse
+Touchscreen
+Authentication
+Encryption
+Computer file
+File system
+Barcode
+Data storage
+Hard disk drive
+Magnetic tape
+Memory card
+Optical disc
+Punched card
+Random-access memory
+Read-only memory
+Solid-state drive
+Computer network
+Email
+Ethernet
+Router (computing)
+Wi-Fi
+HTTP
+Internet protocol suite
+Search engine
+Social media
+Website
+World Wide Web
+Computer programming
+Character encoding
+Compiler
+Programming language
+Assembly language
+C (programming language)
+CSS
+HTML
+Java (programming language)
+JavaScript
+Programming paradigm
+Functional programming
+Object-oriented programming
+Consumer electronics
+Sensor
+Signal processing
+Signal-to-noise ratio
+Circuit design
+Oscilloscope
+Remote control
+Semiconductor device
+Transistor
+Diode
+Light-emitting diode
+Integrated circuit
+Amplifier
+Antenna (radio)
+Capacitor
+Cavity magnetron
+Electrical connector
+Filter (signal processing)
+Inductor
+Power supply
+Printed circuit board
+Resistor
+Switch
+Circuit breaker
+Fuse (electrical)
+Relay
+Transformer
+Vacuum tube
+Waveguide
+Wire
+Nanotechnology
+Nuclear technology
+Technical drawing
+Architectural engineering
+Aerospace engineering
+Biomedical engineering
+Chemical engineering
+Industrial engineering
+Military engineering
+Software engineering
+Factory
+Assembly line
+Automation
+Industrial robot
+Interchangeable parts
+Mass production
+Mechanization
+Standardization
+Landfill
+Recycling
+Waste management
+Fuel
+Candle
+Biofuel
+Charcoal
+Gasoline
+Kerosene
+Oil refinery
+Oil well
+Geothermal power
+Hydroelectricity
+Watermill
+Solar power
+Solar cell
+Windmill
+Electric light
+Incandescent light bulb
+Electric power transmission
+Electric power distribution
+Electrical grid
+Electric generator
+Electricity generation
+Power station
+Turbine
+Gas-turbine engine
+Steam turbine
+Wind turbine
+Cooling tower
+Bleach
+Desalination
+Detergent
+Laundry
+Pasteurization
+Refrigeration
+Sanitary sewer
+Sewage treatment
+Water purification
+Soap
+Water supply
+Aqueduct (water supply)
+Plumbing
+Qanat
+Pumping station
+Water tower
+Well
+Abrasive
+Adhesive
+Ceramic
+Chemical plant
+Composite material
+Dynamite
+Fireworks
+Parchment
+Papyrus
+Petrochemical
+Porcelain
+Woodworking
+Carpentry
+Smelting
+Metalworking
+Die casting
+Extrusion
+Forging
+Heat treating
+Laser cutting
+Rolling (metalworking)
+Soldering
+Steelmaking
+Welding
+Brick
+Quarry
+Cement
+Lumber
+Scaffolding
+Arch
+Ceiling
+Column
+Dome
+Door
+Elevator
+Façade
+Floor
+Foundation (engineering)
+Ladder
+Lighting
+Roof
+Room
+Stairs
+Wall
+Window
+Dock
+Harbor
+Lighthouse
+Pier
+Port
+Pagoda
+Pyramid
+Office
+Warehouse
+Tower
+Tower block
+Skyscraper
+Central heating
+Electrical wiring
+Heating, ventilation, and air conditioning
+Chimney
+Fireplace
+Aswan High Dam
+Hoover Dam
+Itaipu Dam
+Three Gorges Dam
+Flood management
+Levee
+Reservoir
+Drainage
+Brooklyn Bridge
+Golden Gate Bridge
+Tower Bridge
+Tunnel
+Channel Tunnel
+Crane (machine)
+Diesel engine
+Four-stroke engine
+Jet engine
+Hydraulics
+Siphon
+Robotics
+Inclined plane
+Pulley
+Screw mechanism
+Wedge
+Wheel and axle
+System
+Cybernetics
+Axle
+Bearing (mechanical)
+Clutch
+Gear
+Electrical cable
+Chain
+Rope
+Fastener
+Knot
+Nail (fastener)
+Nut (hardware)
+Rivet
+Screw
+Lock and key
+Pipe (fluid conveyance)
+Valve
+Spring (device)
+Container
+Instrumentation
+Barometer
+Calipers
+Photometer
+Ruler
+Spectrometer
+Thermometer
+Ink
+Modelling clay
+Paint
+Brush
+Pencil
+Pigment
+Pen
+Axe
+Chisel
+Drilling
+Hammer
+Plane (tool)
+Saw
+Scissors
+Archimedes' screw
+Harrow (tool)
+Hoe (tool)
+Machete
+Plough
+Rake (tool)
+Sickle
+Shovel
+Wheelbarrow
+Chainsaw
+Combine harvester
+Cotton gin
+Cultivator
+Lawn mower
+Home appliance
+Air conditioning
+Clothes dryer
+Dishwasher
+Ironing
+Microwave oven
+Refrigerator
+Sewing machine
+Sink
+Stove
+Toilet
+Vacuum cleaner
+Washing machine
+Centrifuge
+Lathe
+Loom
+Machine press
+Potter's wheel
+Cathode ray tube
+Communications satellite
+Flat-panel display
+Liquid-crystal display
+Image
+Image scanner
+Postage stamp
+Podcast
+Scroll
+Photocopier
+Printer (device)
+Printing press
+Amateur radio
+Radio broadcasting
+Sound recording and reproduction
+Loudspeaker
+Microphone
+Speech synthesis
+Signal modulation
+Telegraphy
+Cable television
+Satellite television
+Text messaging
+Typewriter
+Video camera
+Dentures
+Prosthesis
+Stethoscope
+Wheelchair
+Bandage
+Syringe
+DNA profiling
+Electrocardiography
+Endoscopy
+Ambulance
+Medical imaging
+Magnetic resonance imaging
+Medical ultrasound
+Radiography
+Tank
+Military technology
+Horses in warfare
+Chariot
+Stealth technology
+War elephant
+Ammunition
+Bulletproof vest
+Helmet
+Chain mail
+Plate armour
+Shield
+Bomb
+Cluster munition
+Improvised explosive device
+Grenade
+Land mine
+Missile
+Castle
+Defensive wall
+Moat
+Napalm
+Dagger
+Sword
+Rapier
+Battle axe
+Bayonet
+Club (weapon)
+Spear
+Military aircraft
+Attack aircraft
+Bomber
+Fighter aircraft
+Aircraft carrier
+Battleship
+Galley
+Naval mine
+Ship of the line
+Submarine
+Torpedo
+Warship
+Boomerang
+Bow and arrow
+Crossbow
+Rifle
+AK-47
+Handgun
+Machine gun
+Musket
+Shotgun
+Gun
+Sling (weapon)
+Artillery
+Ballista
+Battering ram
+Cannon
+Catapult
+Mortar (weapon)
+Weapon of mass destruction
+Biological warfare
+Chemical weapon
+Nuclear weapon
+Thermonuclear weapon
+Chinese calendar
+Gregorian calendar
+Islamic calendar
+Julian calendar
+Atomic clock
+Pendulum
+Sundial
+Watch
+Future
+Leap year
+Past
+Present
+Time zone
+Coordinated Universal Time
+Daylight saving time
+Celestial navigation
+Sextant
+Gyroscope
+Satellite navigation
+Global Positioning System
+Sonar
+Holography
+Optical fiber
+Anti-reflective coating
+Diffraction grating
+Mirror
+Polarizer
+Prism (optics)
+Electron microscope
+Optical microscope
+Optical telescope
+Radio telescope
+Theodolite
+Digital photography
+Photographic film
+Glasses
+Binoculars
+Charge-coupled device
+Interferometry
+Exploration of Mars
+Spacecraft
+Launch vehicle
+Rocket engine
+Space station
+Astronaut
+NASA
+Apollo program
+Soviet space program
+Vostok programme
+Roscosmos
+European Space Agency
+China National Space Administration
+Apollo 11
+International Space Station
+Mir
+Space Shuttle
+Saturn V
+Soyuz (spacecraft)
+Vostok 1
+Hubble Space Telescope
+Sputnik 1
+Voyager program
+Atacama Large Millimeter Array
+Maunakea Observatories
+Canvas
+Felt
+Fiber
+Lace
+Leather
+Linen
+Silk
+Thread (textiles)
+Wool
+Yarn
+Basket weaving
+Crochet
+Dye
+Embroidery
+Knitting
+Sewing
+Spinning (textiles)
+Tapestry
+Weaving
+Public transport
+Travel
+Freight transport
+Cargo
+Land transport
+Passport
+Road transport
+Highway
+Controlled-access highway
+Trail
+Cycling
+Bus
+Motorcycle
+Rickshaw
+Truck
+Taxi
+Van
+Driving
+Parking
+Tire
+Filling station
+Traffic
+Traffic collision
+Carriage
+Cart
+Saddle
+Locomotive
+Steam locomotive
+Train station
+Rail transport
+Railway track
+Rapid transit
+London Underground
+New York City Subway
+High-speed rail
+Shinkansen
+Monorail
+Tram
+Trans-Siberian Railway
+Aviation
+Air traffic control
+Aircraft engine
+Airline
+Airplane
+Airport
+Airship
+Balloon (aeronautics)
+Hot air balloon
+Fixed-wing aircraft
+Glider (aircraft)
+Helicopter
+Jet aircraft
+Parachute
+Unmanned aerial vehicle
+Wing
+Maritime transport
+Lock (water navigation)
+Barge
+Boat
+Canoe
+Cargo ship
+Ferry
+Fishing vessel
+Hovercraft
+Merchant ship
+Passenger ship
+Riverboat
+Sailing
+Sail
+Sailing ship
+Shipbuilding
+Steamship
+Tanker (ship)
+Cable transport
+Pipeline
+Tractor
