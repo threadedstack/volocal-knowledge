@@ -100,6 +100,20 @@
    "url": "https://github.com/threadedstack/volocal-knowledge/releases/download/packs-v1/philosophy-and-religion.vkp"
   },
   {
+   "id": "society-and-social-sciences",
+   "title": "Society and social sciences",
+   "articles": 792,
+   "downloadBytes": 274264064,
+   "installedBytes": 331399168,
+   "sha256": "b62b71d937d257c1ca3e9a5e4319320b19424759c51672382f5eb8b21446bb4b",
+   "formatVersion": 1,
+   "modelName": "bge-small-en-v1.5-q8_0",
+   "modelVersion": "ec38e8da142596baa913124ae50550de284b6916bf59577ef2f0cb9660c2f514",
+   "vectorSize": 384,
+   "dataDate": "2026-12-27",
+   "url": "https://github.com/threadedstack/volocal-knowledge/releases/download/packs-v1/society-and-social-sciences.vkp"
+  },
+  {
    "id": "mathematics",
    "title": "Mathematics",
    "articles": 256,
