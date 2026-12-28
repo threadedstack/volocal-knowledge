@@ -86,6 +86,20 @@
    "url": "https://github.com/threadedstack/volocal-knowledge/releases/download/packs-v1/everyday-life.vkp"
   },
   {
+   "id": "philosophy-and-religion",
+   "title": "Philosophy and religion",
+   "articles": 384,
+   "downloadBytes": 143335424,
+   "installedBytes": 173207552,
+   "sha256": "7bd836a82c9efce282929b82c542a509cacc1eb573ed77375f9922c938d54589",
+   "formatVersion": 1,
+   "modelName": "bge-small-en-v1.5-q8_0",
+   "modelVersion": "ec38e8da142596baa913124ae50550de284b6916bf59577ef2f0cb9660c2f514",
+   "vectorSize": 384,
+   "dataDate": "2026-12-27",
+   "url": "https://github.com/threadedstack/volocal-knowledge/releases/download/packs-v1/philosophy-and-religion.vkp"
+  },
+  {
    "id": "mathematics",
    "title": "Mathematics",
    "articles": 256,
