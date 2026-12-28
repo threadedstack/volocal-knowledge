@@ -16,6 +16,20 @@
    "url": "https://github.com/threadedstack/volocal-knowledge/releases/download/packs-v1/general.vkp"
   },
   {
+   "id": "people",
+   "title": "People",
+   "articles": 1812,
+   "downloadBytes": 763125760,
+   "installedBytes": 918835200,
+   "sha256": "c305c564aba29164407811254f696cd0115b970e4c4e999d4f18e5ca5b9155b1",
+   "formatVersion": 1,
+   "modelName": "bge-small-en-v1.5-q8_0",
+   "modelVersion": "ec38e8da142596baa913124ae50550de284b6916bf59577ef2f0cb9660c2f514",
+   "vectorSize": 384,
+   "dataDate": "2026-12-27",
+   "url": "https://github.com/threadedstack/volocal-knowledge/releases/download/packs-v1/people.vkp"
+  },
+  {
    "id": "mathematics",
    "title": "Mathematics",
    "articles": 256,
