@@ -1,0 +1,423 @@
+Belt (clothing)
+Button
+Cloak
+Coat
+Cosmetics
+Perfume
+Dress
+Skirt
+Glove
+Hairstyle
+Beard
+Moustache
+Wig
+Handbag
+Hat
+Mask
+Nightwear
+Nudity
+Scarf
+Shirt
+Shoe
+Boot
+Suit
+Swimsuit
+Trousers
+Underwear
+Bra
+Sock
+Diaper
+Umbrella
+Uniform
+Veil
+Wallet
+Zipper
+Eating
+Drinking
+Meal
+Breakfast
+Lunch
+Dinner
+Snack
+Vegetarianism
+Veganism
+Cuisine
+Chinese cuisine
+Fast food
+French cuisine
+Japanese cuisine
+Indian cuisine
+Italian cuisine
+Mexican cuisine
+Baking
+Cooking oil
+Vegetable oil
+Frying
+Grilling
+Steaming
+Culinary arts
+Canning
+Fruit preserves
+Pickling
+Smoking (cooking)
+Brewing
+Bar (establishment)
+Restaurant
+Biscuit
+Breakfast cereal
+Curry
+Dessert
+Cake
+Candy
+Chocolate
+Dumpling
+Noodles
+Pasta
+Pastry
+Pie
+Pizza
+Popcorn
+Porridge
+Salad
+Sandwich
+Hamburger
+Soup
+Stew
+Sushi
+Taco
+Beef
+Lamb and mutton
+Pork
+Bacon
+Ham
+Lard
+Poultry
+Chicken as food
+Sausage
+Seafood
+Fish as food
+Eggs as food
+Honey
+Butter
+Cream
+Margarine
+Ice cream
+Soy milk
+Tofu
+Yogurt
+Flour
+Condiment
+Ketchup
+Mayonnaise
+Mustard (condiment)
+Sauce
+Soy sauce
+Herb
+Vinegar
+Black tea
+Green tea
+Juice
+Soft drink
+Coca-Cola
+Beer
+Cider
+Cocktail
+Liquor
+Rum
+Vodka
+Whisky
+Wine
+Household
+Nuclear family
+Extended family
+Stepfamily
+Kinship
+Affinity (law)
+Clan
+Consanguinity
+Lineage (anthropology)
+Interpersonal relationship
+Intimate relationship
+Breakup
+Cohabitation
+Concubinage
+Infidelity
+Same-sex relationship
+Arranged marriage
+Courtship
+Dating
+Romance
+Wedding
+Divorce
+Monogamy
+Polygamy
+Family planning
+Adoption
+Orphan
+Husband
+Wife
+Parent
+Father
+Mother
+Sibling
+Brother
+Sister
+Twin
+Grandparent
+Cousin
+Pet
+Bathtub
+Bed
+Cabinetry
+Carpet
+Chair
+Couch
+Incense
+Pillow
+Shower
+Table (furniture)
+Chopsticks
+Cookware and bakeware
+Cutlery
+Fork
+Spoon
+Tableware
+Cup
+Plate (dishware)
+House
+Apartment
+Fence
+Hut
+Igloo
+Palace
+Tent
+Hotel
+Bathroom
+Bedroom
+Garage (residential)
+Kitchen
+Sauna
+Transgender
+Intersex
+Heterosexuality
+Homosexuality
+Bisexuality
+Asexuality
+LGBTQ people
+Human sexual activity
+Foreplay
+Kiss
+Oral sex
+Anal sex
+BDSM
+Incest
+Masturbation
+Orgasm
+Promiscuity
+Prostitution
+Combined oral contraceptive pill
+Condom
+Fertility
+Sex education
+Age of consent
+Pornography
+Sexual attraction
+Sexual fetishism
+Virginity
+Boy
+Girl
+Young adult
+Middle age
+Leisure
+Hobby
+Aquarium
+Beauty pageant
+Collecting
+Fan (person)
+Karaoke
+Party
+Puzzle
+Crossword
+Jigsaw puzzle
+Maze
+Riddle
+Rubik's Cube
+Professional wrestling
+Quiz
+Recreation
+Vacation
+Playground
+Amusement park
+Disneyland
+Camping
+Hiking
+Zoo
+Action figure
+Doll
+Barbie
+Frisbee
+Kite
+Lego
+Marble (toy)
+Scale model
+Spinning top
+Stuffed toy
+Backgammon
+Chess
+Checkers
+Go (game)
+Mancala
+Monopoly (game)
+Pachisi
+Scrabble
+Xiangqi
+Tarot
+Blackjack
+Contract bridge
+Poker
+Casino
+Dice
+Lottery
+Roulette
+Slot machine
+Role-playing game
+Video game console
+Esports
+Final Fantasy
+Grand Theft Auto
+The Legend of Zelda
+Minecraft
+Pokémon
+Tetris
+Arcade game
+Pinball
+Dominoes
+Hide-and-seek
+Hopscotch
+Mahjong
+Tag (game)
+Doping in sport
+Extreme sport
+Sports equipment
+Ball
+Women's sports
+Olympic Games
+Ancient Olympic Games
+Paralympic Games
+Summer Olympic Games
+Winter Olympic Games
+Asian Games
+Mascot
+Stadium
+American football
+National Football League
+Copa América
+FIFA World Cup
+La Liga
+Premier League
+UEFA Champions League
+Australian rules football
+Baseball
+Major League Baseball
+Softball
+Basketball
+National Basketball Association
+Cricket
+Cricket World Cup
+Curling
+Field hockey
+Handball
+Ice hockey
+National Hockey League
+Kabaddi
+Lacrosse
+Netball
+Polo
+Rugby football
+Rugby league
+Rugby sevens
+Rugby union
+Rugby World Cup
+Tug of war
+Volleyball
+Beach volleyball
+Running
+Marathon
+Jumping
+Track and field
+100 metres
+Discus throw
+High jump
+Hurdling
+Javelin throw
+Long jump
+Pole vault
+Shot put
+Walking
+Ice skating
+Figure skating
+Speed skating
+Roller skating
+Skateboarding
+Diving (sport)
+Rowing (sport)
+Sailing (sport)
+Underwater diving
+Swimming pool
+Competitive swimming
+Boxing
+Brazilian jiu-jitsu
+Capoeira
+Chinese martial arts
+Jujutsu
+Karate
+Kickboxing
+Mixed martial arts
+Muay Thai
+Taekwondo
+Wrestling
+Judo
+Sumo
+Angling
+Archery
+Auto racing
+Formula One
+Badminton
+Bowling
+Tenpin bowling
+Bodybuilding
+Bullfighting
+Climbing
+Mountaineering
+Rock climbing
+Cue sports
+Pool (cue sports)
+Snooker
+Cycle sport
+Road bicycle racing
+Tour de France
+Darts
+Equestrianism
+Horse racing
+Fencing
+Gladiator
+Golf
+Gymnastics
+Artistic gymnastics
+Powerlifting
+Rodeo
+Shooting sports
+Biathlon
+Skiing
+Alpine skiing
+Ski jumping
+Sled
+Bobsleigh
+Luge
+Snowboarding
+Squash (sport)
+Surfing
+Table tennis
+Tennis
+Grand Slam (tennis)
+Olympic weightlifting
