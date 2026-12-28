@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "mathematics",
+   "title": "Mathematics",
+   "articles": 256,
+   "downloadBytes": 64536576,
+   "installedBytes": 77492224,
+   "sha256": "02390fbf7a8f8c7f9b06c19a1fb7448e67c83990ea55a79a74fa3c4baee7decf",
+   "formatVersion": 1,
+   "modelName": "bge-small-en-v1.5-q8_0",
+   "modelVersion": "ec38e8da142596baa913124ae50550de284b6916bf59577ef2f0cb9660c2f514",
+   "vectorSize": 384,
+   "dataDate": "2026-12-27",
+   "url": "https://github.com/threadedstack/volocal-knowledge/releases/download/packs-v1/mathematics.vkp"
+  }
+ ]
+}
